@@ -1,0 +1,9 @@
+Es importante que un desarrollador sepa utilizar la terminal para navegar y organizar archivos dentro de un proyecto, ya 
+que esta herramienta permite gestionar de manera eficiente la estructura y el contenido de los archivos necesarios para 
+el desarrollo de software. A través de la terminal es posible crear, mover, copiar, renombrar y eliminar archivos o 
+carpetas de forma rápida, lo que facilita la organización del proyecto. Además, muchas herramientas utilizadas en 
+programación, como Git, gestores de paquetes y entornos de desarrollo, funcionan principalmente mediante comandos 
+ejecutados desde la terminal. El conocimiento de esta herramienta también permite realizar tareas en menos pasos,
+haciendo más eficiente el trabajo del desarrollador, lo que le permitirá aplicar a esto a sistemas y proyectos
+de mayor complejidad. Por estas razones, el uso de la terminal contribuye a mejorar la productividad,
+el control sobre el proyecto y la capacidad de resolver problemas durante el proceso de desarrollo.

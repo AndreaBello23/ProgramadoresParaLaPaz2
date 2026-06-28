@@ -1,0 +1,9 @@
+git clone https://github.com/AndreaBello23/ProgramadoresParaLaPaz2.git
+cd ProgramadoresParaLaPaz2
+mkdir semana2
+ls
+cd semana2
+touch preguntas-semana2.txt
+touch comandos-terminal.txt
+touch reflexion-semana2.txt
+ls
